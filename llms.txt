@@ -1,0 +1,8 @@
+# ObsidianGrid Studio Hub
+> Free, privacy-first client-side web tools, curated open-source software directory, and technical RSS digest.
+
+## Live Sites
+- [ObsidianGrid Studio Hub](https://obsidiangrid.github.io/): Main showcase of free open web projects and procedural labs.
+- [MicroTools Studio](https://obsidiangrid.github.io/microtools-studio/): 12 zero-upload browser tools (index & tools: https://obsidiangrid.github.io/microtools-studio/llms.txt).
+- [IndieStack Directory](https://obsidiangrid.github.io/indiestack-directory/): 48 curated free & open-source tools for indie devs & local AI.
+- [ByteBrief Digest](https://obsidiangrid.github.io/bytebrief-digest/): Concise OSS & game-dev digest + RSS 2.0 feed.
